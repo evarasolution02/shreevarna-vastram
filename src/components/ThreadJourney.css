@@ -1,0 +1,243 @@
+
+/* =========================================
+   SHREEVARNA - GOLDEN THREAD JOURNEY
+========================================= */
+
+.sv-main-content {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Golden thread layer */
+.sv-thread-journey {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 2;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* Soft glow */
+.sv-thread-glow {
+  fill: none;
+  stroke: #d8b46d;
+  stroke-width: 6px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.16;
+  filter: url(#sv-silk-glow);
+}
+
+/* Main golden thread */
+.sv-thread-line {
+  fill: none;
+  stroke: url(#sv-silk-gradient);
+  stroke-width: 2.2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.88;
+  filter: url(#sv-silk-glow);
+}
+
+/* =========================================
+   SECTION POSITIONING
+========================================= */
+
+.sv-collections,
+.sv-legacy,
+.sv-process,
+.sv-partnership,
+#faq {
+  position: relative;
+}
+
+/* Keep process cards above the thread */
+.sv-process-card {
+  position: relative;
+  z-index: 3;
+}
+
+/* Keep section content readable */
+.sv-collection-header,
+.sv-collection-filters,
+.sv-collection-grid,
+.sv-collection-bottom,
+.sv-legacy-inner,
+.sv-legacy-footer {
+  position: relative;
+  z-index: 3;
+}
+
+/* =========================================
+   SEWING MACHINE
+   Preserve original machine appearance
+========================================= */
+
+.sv-collections {
+  overflow: visible;
+}
+
+.sv-thread-machine {
+  position: absolute;
+  top: 0;
+  right: 2.5%;
+  width: 270px;
+  height: 200px;
+  display: block;
+  z-index: 10;
+  pointer-events: none;
+  opacity: 0.58;
+  transform: scaleX(-1);
+}
+
+.sv-sewing-machine-icon {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+/* =========================================
+   FAQ THREAD END
+========================================= */
+
+#faq {
+  position: relative;
+}
+
+.sv-thread-end {
+  position: absolute;
+  left: 28px;
+  bottom: 35px;
+  width: 24px;
+  height: 24px;
+  border: 2px solid #c99a45;
+  border-radius: 50%;
+  background: #f7f0e3;
+  box-shadow: 0 0 12px rgba(201, 154, 69, 0.25);
+  z-index: 5;
+}
+
+.sv-thread-end span {
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  background: #641329;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .sv-thread-machine {
+    width: 210px;
+    height: 155px;
+  }
+
+  .sv-thread-line {
+    stroke-width: 1.8px;
+  }
+
+  .sv-thread-glow {
+    stroke-width: 5px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .sv-thread-machine {
+    width: 145px;
+    height: 110px;
+    right: 1.5%;
+    opacity: 0.48;
+  }
+
+  .sv-thread-line {
+    stroke-width: 1.4px;
+    opacity: 0.7;
+  }
+
+  .sv-thread-glow {
+    stroke-width: 4px;
+    opacity: 0.12;
+  }
+
+  .sv-thread-end {
+    left: 15px;
+    bottom: 25px;
+    width: 18px;
+    height: 18px;
+  }
+
+  .sv-thread-end span {
+    inset: 4px;
+  }
+}
+
+/* Glowing head of the thread */
+.sv-thread-tip {
+  fill: #f1d18b;
+  stroke: #c99a45;
+  stroke-width: 1.5px;
+  filter: drop-shadow(0 0 6px rgba(231, 189, 105, 0.9));
+} 
+
+
+
+/* Card ni niche dots */
+.sv-thread-node {
+  fill: #f7f0e3;
+  stroke: #c99a45;
+  stroke-width: 1.5px;
+  opacity: 0.9;
+}
+
+.sv-thread-node-lit {
+  fill: #c99a45;
+  stroke: #f1d18b;
+  stroke-width: 1.5px;
+  filter: drop-shadow(0 0 6px rgba(231, 189, 105, 0.9));
+}
+
+
+.sv-thread-journey {
+  z-index: 6;
+}
+
+/* Card ni niche dots */
+.sv-thread-node {
+  fill: #f7f0e3;
+  stroke: #c99a45;
+  stroke-width: 1.5px;
+  opacity: 0.9;
+}
+
+.sv-thread-node-lit {
+  fill: #c99a45;
+  stroke: #f1d18b;
+  stroke-width: 1.5px;
+  filter: drop-shadow(0 0 6px rgba(231, 189, 105, 0.9));
+}
+
+/* Jooni spool: position measure mate DOM ma rahe, pan dekhay nahi */
+.sv-thread-end {
+  opacity: 0;
+  pointer-events: none;
+  z-index: 7;
+}
+
+/* Glowing head of the thread */
+.sv-thread-tip {
+  fill: #f1d18b;
+  stroke: #c99a45;
+  stroke-width: 1.5px;
+  filter: drop-shadow(0 0 6px rgba(231, 189, 105, 0.9));
+}

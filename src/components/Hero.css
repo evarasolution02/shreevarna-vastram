@@ -1,0 +1,814 @@
+
+/* ==========================================
+   SHREEVARNA - PREMIUM CINEMATIC HERO
+========================================== */
+
+.sv-hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+
+  background: #241512;
+  color: #fffaf2;
+}
+
+/* ==========================================
+   TEMPORARY BACKGROUND
+========================================== */
+
+.sv-hero-background {
+  position: absolute;
+  inset: -5% 0;
+  overflow: hidden;
+  z-index: 0;
+
+  background:
+    radial-gradient(
+      ellipse at 78% 42%,
+      rgba(139, 79, 42, 0.42),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 88% 90%,
+      rgba(201, 154, 69, 0.15),
+      transparent 35%
+    ),
+    linear-gradient(
+      115deg,
+      #1b0b0d 0%,
+      #35151d 48%,
+      #25100e 100%
+    );
+}
+
+/* Textile Pattern */
+
+.sv-hero-pattern {
+  position: absolute;
+  inset: 0;
+
+  opacity: 0.16;
+
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 18px,
+      rgba(201, 154, 69, 0.18) 19px,
+      transparent 20px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 18px,
+      rgba(201, 154, 69, 0.12) 19px,
+      transparent 20px
+    );
+
+  mask-image: linear-gradient(
+    90deg,
+    transparent 15%,
+    black 100%
+  );
+}
+
+/* Golden Light */
+
+.sv-hero-glow {
+  position: absolute;
+  right: 10%;
+  top: 10%;
+
+  width: 550px;
+  height: 550px;
+
+  border-radius: 50%;
+
+  background: rgba(201, 154, 69, 0.10);
+  filter: blur(110px);
+
+  animation: svGlow 7s ease-in-out infinite alternate;
+}
+
+@keyframes svGlow {
+  from {
+    transform: scale(0.9);
+    opacity: 0.5;
+  }
+
+  to {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+/* ==========================================
+   DECORATIVE TEXTILE VISUAL
+========================================== */
+
+.sv-hero-decoration {
+  position: absolute;
+
+  width: 48%;
+  height: 100%;
+
+  right: 0;
+  top: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0.95;
+}
+
+.sv-hero-circle {
+  position: absolute;
+  border-radius: 50%;
+
+  border: 1px solid rgba(201, 154, 69, 0.35);
+}
+
+.sv-circle-one {
+  width: min(36vw, 520px);
+  aspect-ratio: 1;
+
+  animation: svRotate 35s linear infinite;
+}
+
+.sv-circle-two {
+  width: min(29vw, 410px);
+  aspect-ratio: 1;
+
+  border-style: dashed;
+  border-color: rgba(201, 154, 69, 0.23);
+
+  animation: svRotate 45s linear infinite reverse;
+}
+
+@keyframes svRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Fabric Typography */
+
+.sv-hero-fabric {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  color: #C99A45;
+  font-family: "Playfair Display", serif;
+
+  opacity: 0.65;
+}
+
+.sv-hero-fabric span:first-child {
+  font-size: clamp(35px, 5vw, 75px);
+  letter-spacing: 5px;
+}
+
+.sv-hero-fabric span:nth-child(2) {
+  font-size: clamp(20px, 2.5vw, 35px);
+  letter-spacing: 12px;
+  margin-top: 5px;
+}
+
+.sv-fabric-line {
+  width: 160px;
+  height: 1px;
+
+  background: #C99A45;
+  margin: 28px 0;
+}
+
+.sv-hero-fabric .sv-fabric-caption {
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+/* ==========================================
+   OVERLAY
+========================================== */
+
+.sv-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(24, 8, 12, 0.94) 0%,
+      rgba(36, 15, 21, 0.87) 40%,
+      rgba(36, 15, 21, 0.32) 75%,
+      rgba(36, 15, 21, 0.22) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(24, 8, 12, 0.55),
+      transparent 35%
+    );
+}
+
+/* ==========================================
+   BORDER FRAME
+========================================== */
+
+.sv-hero-frame {
+  position: absolute;
+  inset: 18px;
+
+  z-index: 2;
+  pointer-events: none;
+
+  border: 1px solid rgba(201, 154, 69, 0.25);
+}
+
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+
+.sv-hero-content {
+  position: relative;
+  z-index: 3;
+
+  width: 100%;
+  max-width: 1550px;
+
+  margin: auto;
+  padding: 170px 8% 150px;
+}
+
+/* Eyebrow */
+
+.sv-hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  color: #D8B46D;
+
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 5px;
+
+  margin-bottom: 32px;
+}
+
+.sv-hero-eyebrow span {
+  width: 35px;
+  height: 1px;
+  background: #C99A45;
+}
+
+/* Heading */
+
+.sv-hero-title {
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(58px, 7.2vw, 108px);
+  font-weight: 400;
+
+  line-height: 1.08;
+  letter-spacing: -3px;
+
+  max-width: 1050px;
+}
+
+.sv-title-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 5px;
+}
+
+.sv-title-line > span {
+  display: block;
+}
+
+/* Description */
+
+.sv-hero-description {
+  max-width: 560px;
+
+  margin-top: 28px;
+
+  font-size: 16px;
+  line-height: 1.9;
+
+  color: rgba(255, 250, 242, 0.78);
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.sv-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  margin-top: 38px;
+}
+
+.sv-hero-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+
+  padding: 17px 28px;
+
+  background: #C99A45;
+  color: #241512;
+
+  text-decoration: none;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  transition: all 0.35s ease;
+}
+
+.sv-hero-primary:hover {
+  background: #E4C17E;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(201, 154, 69, 0.2);
+}
+
+.sv-hero-secondary {
+  color: #fffaf2;
+
+  text-decoration: none;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  border-bottom: 1px solid #C99A45;
+  padding-bottom: 8px;
+
+  transition: color 0.3s ease;
+}
+
+.sv-hero-secondary:hover {
+  color: #D8B46D;
+}
+
+/* ==========================================
+   BOTTOM DETAILS
+========================================== */
+
+.sv-hero-bottom {
+  position: absolute;
+  z-index: 3;
+
+  left: 8%;
+  right: 8%;
+  bottom: 38px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  color: rgba(255, 250, 242, 0.65);
+
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.sv-scroll-indicator {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #D8B46D;
+  text-decoration: none;
+}
+
+.sv-scroll-indicator svg {
+  animation: svArrow 1.5s ease-in-out infinite;
+}
+
+@keyframes svArrow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+/* ==========================================
+   VIDEO COMING SOON STATUS
+========================================== */
+
+.sv-video-status {
+  position: absolute;
+  right: 8%;
+  bottom: 95px;
+
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: rgba(255, 250, 242, 0.6);
+
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.sv-status-dot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+  background: #C99A45;
+
+  box-shadow: 0 0 12px rgba(201, 154, 69, 0.8);
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+  .sv-hero-content {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .sv-hero-decoration {
+    width: 42%;
+    opacity: 0.55;
+  }
+
+  .sv-hero-title {
+    font-size: clamp(55px, 7.5vw, 82px);
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+  .sv-hero {
+    min-height: 100svh;
+  }
+
+  .sv-hero-decoration {
+    width: 100%;
+    opacity: 0.25;
+  }
+
+  .sv-circle-one {
+    width: 75vw;
+  }
+
+  .sv-circle-two {
+    width: 62vw;
+  }
+
+  .sv-hero-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(24, 8, 12, 0.88),
+        rgba(24, 8, 12, 0.65)
+      ),
+      linear-gradient(
+        0deg,
+        rgba(24, 8, 12, 0.75),
+        transparent
+      );
+  }
+
+  .sv-hero-frame {
+    inset: 10px;
+  }
+
+  .sv-hero-content {
+    padding: 150px 26px 150px;
+  }
+
+  .sv-hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 3px;
+    gap: 9px;
+    margin-bottom: 25px;
+  }
+
+  .sv-hero-eyebrow span {
+    width: 20px;
+  }
+
+  .sv-hero-title {
+    font-size: clamp(46px, 11.5vw, 68px);
+    letter-spacing: -1.8px;
+    line-height: 1.13;
+  }
+
+  .sv-hero-description {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 20px;
+    max-width: 440px;
+  }
+
+  .sv-hero-actions {
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 30px;
+  }
+
+  .sv-hero-primary {
+    padding: 15px 19px;
+    font-size: 12px;
+  }
+
+  .sv-hero-secondary {
+    font-size: 12px;
+  }
+
+  .sv-hero-bottom {
+    left: 26px;
+    right: 26px;
+    bottom: 24px;
+  }
+
+  .sv-hero-bottom > span {
+    display: none;
+  }
+
+  .sv-scroll-indicator {
+    font-size: 9px;
+  }
+
+  .sv-video-status {
+    display: none;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+  .sv-hero-content {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .sv-hero-title {
+    font-size: 43px;
+  }
+
+  .sv-hero-description {
+    font-size: 13px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .sv-hero-glow,
+  .sv-circle-one,
+  .sv-circle-two,
+  .sv-scroll-indicator svg {
+    animation: none;
+  }
+}
+
+
+
+
+/* ===== SAREE EMBROIDERY VIDEO ===== */
+
+.sv-hero-background {
+  position: absolute;
+  inset: -5% 0;
+  overflow: hidden;
+  z-index: 0;
+  background: #241512;
+}
+
+.sv-hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Cinematic Dark Overlay */
+
+.sv-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(24, 8, 12, 0.90) 0%,
+      rgba(36, 15, 21, 0.68) 45%,
+      rgba(36, 15, 21, 0.30) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(24, 8, 12, 0.55),
+      transparent 45%
+    );
+}
+
+
+
+/* =================================
+   SHREEVARNA HERO - FINAL REFINEMENT
+================================= */
+
+/* VIDEO MORE VISIBLE */
+
+.sv-hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(1.12) saturate(1.08);
+}
+
+/* REDUCE DARK OVERLAY */
+
+.sv-hero-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(30, 12, 16, 0.72) 0%,
+      rgba(36, 15, 21, 0.48) 42%,
+      rgba(36, 15, 21, 0.18) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(30, 12, 16, 0.38),
+      transparent 45%
+    );
+}
+
+/* HEADING SIZE REDUCE */
+
+.sv-hero-title {
+  font-size: clamp(52px, 6.1vw, 88px);
+  line-height: 1.13;
+  letter-spacing: -2px;
+  max-width: 900px;
+}
+
+/* DESCRIPTION */
+
+.sv-hero-description {
+  max-width: 530px;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-top: 22px;
+  color: rgba(255, 250, 242, 0.92);
+}
+
+/* EYEBROW */
+
+.sv-hero-eyebrow {
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+/* BUTTONS */
+
+.sv-hero-actions {
+  margin-top: 30px;
+  gap: 25px;
+}
+
+.sv-hero-primary {
+  padding: 15px 24px;
+  font-size: 12px;
+}
+
+.sv-hero-secondary {
+  font-size: 12px;
+}
+
+/* FRAME */
+
+.sv-hero-frame {
+  border-color: rgba(201, 154, 69, 0.35);
+}
+
+/* BOTTOM TEXT */
+
+.sv-hero-bottom {
+  color: rgba(255, 250, 242, 0.85);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .sv-hero-title {
+    font-size: clamp(43px, 10vw, 62px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+  }
+
+  .sv-hero-description {
+    font-size: 14px;
+  }
+
+  .sv-hero-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(30, 12, 16, 0.78),
+        rgba(30, 12, 16, 0.42)
+      ),
+      linear-gradient(
+        0deg,
+        rgba(30, 12, 16, 0.55),
+        transparent
+      );
+  }
+}
+
+
+
+/* ===== HERO TEXT FINAL SIZE ===== */
+
+.sv-hero-content {
+  padding-left: 8%;
+  padding-right: 8%;
+}
+
+.sv-hero-title {
+  font-size: clamp(44px, 5.1vw, 74px);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+  max-width: 850px;
+}
+
+.sv-title-line {
+  padding-bottom: 3px;
+}
+
+.sv-hero-eyebrow {
+  font-size: 9px;
+  letter-spacing: 3.5px;
+  margin-bottom: 23px;
+}
+
+.sv-hero-description {
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 490px;
+  margin-top: 20px;
+}
+
+.sv-hero-actions {
+  margin-top: 27px;
+  gap: 24px;
+}
+
+.sv-hero-primary {
+  padding: 14px 22px;
+  font-size: 12px;
+}
+
+.sv-hero-secondary {
+  font-size: 12px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .sv-hero-title {
+    font-size: clamp(39px, 9vw, 55px);
+    line-height: 1.15;
+    letter-spacing: -1px;
+  }
+
+  .sv-hero-description {
+    font-size: 13px;
+  }
+}

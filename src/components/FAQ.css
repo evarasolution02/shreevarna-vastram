@@ -1,0 +1,259 @@
+
+.sv-faq {
+  position: relative;
+  overflow: hidden;
+  padding: 85px 7% 25px;
+  background: #f7f0e3;
+  color: #281714;
+}
+
+.sv-faq-container {
+  max-width: 1350px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 85px;
+  align-items: start;
+}
+
+/* LEFT INTRO */
+
+.sv-faq-intro {
+  position: relative;
+  padding-top: 15px;
+}
+
+.sv-faq-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a17b40;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.sv-faq-eyebrow span {
+  width: 27px;
+  height: 1px;
+  background: #a17b40;
+}
+
+.sv-faq-intro h2 {
+  position: relative;
+  z-index: 1;
+  margin: 25px 0 20px;
+  color: #641329;
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 4.5vw, 62px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+}
+
+.sv-faq-intro h2 em {
+  color: #a17b40;
+  font-weight: 400;
+}
+
+.sv-faq-intro > p {
+  max-width: 340px;
+  color: #796960;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.sv-faq-contact {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 28px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #b99560;
+  color: #98723d;
+  text-decoration: none;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+
+.sv-faq-contact span {
+  color: #641329;
+  font-size: 11px;
+  font-weight: 600;
+  transition: letter-spacing .3s ease;
+}
+
+.sv-faq-contact:hover span {
+  letter-spacing: 2px;
+}
+
+.sv-faq-decoration {
+  position: absolute;
+  z-index: 0;
+  right: 15px;
+  bottom: -90px;
+  color: rgba(100, 19, 41, .045);
+  font-family: Georgia, serif;
+  font-size: 180px;
+  line-height: 1;
+}
+
+/* FAQ LIST */
+
+.sv-faq-list {
+  border-top: 1px solid rgba(100, 19, 41, .2);
+}
+
+.sv-faq-item {
+  border-bottom: 1px solid rgba(100, 19, 41, .2);
+}
+
+.sv-faq-question {
+  width: 100%;
+  min-height: 77px;
+  padding: 17px 0;
+  display: grid;
+  grid-template-columns: 35px 1fr 35px;
+  align-items: center;
+  gap: 13px;
+  border: 0;
+  background: transparent;
+  color: #641329;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sv-faq-number {
+  color: #a17b40;
+  font-family: Georgia, serif;
+  font-size: 13px;
+}
+
+.sv-faq-question-text {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.5;
+  transition: color .3s ease;
+}
+
+.sv-faq-item.active .sv-faq-question-text {
+  color: #a17b40;
+}
+
+.sv-faq-toggle {
+  width: 31px;
+  height: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(161, 123, 64, .5);
+  border-radius: 50%;
+  color: #98723d;
+  transition: all .3s ease;
+}
+
+.sv-faq-item.active .sv-faq-toggle {
+  background: #641329;
+  border-color: #641329;
+  color: #f7f0e3;
+  transform: rotate(180deg);
+}
+
+.sv-faq-answer-wrapper {
+  overflow: hidden;
+}
+
+.sv-faq-answer {
+  max-width: 570px;
+  margin: 0 45px 22px 48px;
+  color: #796960;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+/* FOOTER */
+
+.sv-faq-footer {
+  max-width: 1350px;
+  margin: 55px auto 0;
+  padding-top: 17px;
+  border-top: 1px solid rgba(100, 19, 41, .2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.sv-faq-footer span {
+  color: #98723d;
+  font-size: 8px;
+  letter-spacing: 1.7px;
+}
+
+.sv-faq-footer p {
+  margin: 0;
+  color: #641329;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .sv-faq {
+    padding: 70px 5% 25px;
+  }
+
+  .sv-faq-container {
+    gap: 40px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .sv-faq {
+    padding: 60px 6% 22px;
+  }
+
+  .sv-faq-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .sv-faq-intro h2 {
+    font-size: 45px;
+  }
+
+  .sv-faq-question {
+    grid-template-columns: 25px 1fr 30px;
+    gap: 9px;
+    min-height: 70px;
+  }
+
+  .sv-faq-question-text {
+    font-size: 15px;
+  }
+
+  .sv-faq-answer {
+    margin: 0 30px 18px 34px;
+    font-size: 11px;
+  }
+
+  .sv-faq-footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 9px;
+    margin-top: 35px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sv-faq *,
+  .sv-faq *::before,
+  .sv-faq *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
